@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Netflix</title>
+
+    <style>
+      @font-face {
+        font-family: 'Netflix';
+        src: url('/netflix-img/segoe-ui-4-cufonfonts/Segoe\ UI.ttf') format('truetype');
+        src: url('/netflix-img/segoe-ui-4-cufonfonts/Segoe\ UI\ Bold.ttf') format('truetype');
+       
+        
+      }
+    
+      .font-custom {
+        font-family: 'Netflix';
+      }
+    </style>
+  
+    <link rel="stylesheet" href="/netflix-img/segoe-ui-4-cufonfonts/Segoe UI Bold.ttf">
+    
+    <style>
+        .overlay {
+            background: rgba(0, 0, 0, 0.5);
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 1;
+        }
+        #header, #content {
+            position: relative;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body class=" relative bg-black text-white flex-wrap font-custom">
+    <div id="container" class="pt-8 bg-cover w-full  no-repeat relative h-1/5  lg:h-1/3" style="background: url(/netflix-img/images/header-image.png);">
+
+        <div class="overlay"></div>
+        <div id="header" class="flex justify-around items-center ">
+            <img src="/netflix-img/images/logo.png" alt="logo" class="w-24 sm:w-36">
+                <select name="language" id="" class="w-50 sm:ml-96 sm:w-56 bg-black bg-opacity-70 text-white h-10 rounded">
+                    <option value="English">English</option>
+                    <option value="Spanish">Spanish</option>
+                    <option value="Chinese">Chinese</option>
+                    <option value="Kiswahili">Kiswahili</option>
+                </select>
+                <button class="m-2 bg-red-600 w-24 text-white rounded h-8" onclick="window.close()">Sign Out</button>
+        </div>
+        <div class="flex justify-center text-center  items-center min-h-screen">
+            <div id="content"  class="text-white">
+                <h5 class="text-xl sm:text-2xl">Welcome back!</h5>
+                <h1 class="text-3xl sm:text-5xl">Unlimited movies, TV shows, and <br> more</h1>
+                <h5 class="text-xl sm:text-2xl">Watch anywhere. Cancel anytime.</h5>
+                <button class="text-xl m-2 bg-red-600 w-80 text-white rounded h-14">Restart Your Membership ></button>
+            </div>
+        </div>
+    </div>
+    
+
+        <div id="container2" class="m-4 flex justify-center items-center text-center flex-col-reverse sm:flex-row items-center flex-wrap sm:mt-20 sm:mb-20 bg-black text-white   border-b-8 border-gray-900">
+            <section class="sm:ml-14 ">
+                <h1 class="text-3xl sm:text-5xl  mb-4">Enjoy On Your TV</h1>
+                <p class="text-base sm:text-xl">Watch on Smart TVs, Playstation, Xbox, <br> Chromecast, Apple TV, Blu-ray players, and more.</p>
+            </section>
+            
+                <img src="/netflix-img/images/feature-1.png" alt="" class="w-full sm:w-1/2 mt-2">
+            
+    
+    </div>
+
+   
+    <div id="container3" class="m-4 flex justify-center items-center flex-col-reverse sm:flex-row flex-wrap sm:mt-20 sm:mb-20 bg-black text-white border-b-8 border-gray-900">
+      <img src="/netflix-img/images/feature-2.png" alt="" class="w-full sm:w-1/2 mt-2">
+      <section class="sm:ml-14 text-center">  <h1 class="text-3xl sm:text-5xl mb-4">Download your <br> shows to watch <br> offline</h1>
+        <p class="text-base sm:text-xl">Save your favorites easily and always have something to watch.</p>
+      </section>
+    </div>
+    
+
+
+
+        <div id="container4" class="m-4 flex justify-center items-center  sm:flex-row items-center flex-wrap sm:mt-20 sm:mb-20 bg-black text-white   border-b-8 border-gray-900">
+            <section class="sm:ml-14 text-center">
+                <h1 class="text-3xl sm:text-5xl  mb-4">Watch everywhere</h1>
+                <p class="text-base sm:text-xl">Stream unlimited movies and TV shows on your <br> phone, tablet, laptop, and TV.</p>
+            </section>
+                <img src="/netflix-img/images/feature-3.png" alt="" class="w-full sm:w-1/2 mt-2">
+        
+        </div>
+
+    
+        <div id="container5" class="m-4 flex justify-center items-center flex-col-reverse sm:flex-row items-center flex-wrap sm:mt-20 sm:mb-20 bg-black text-white   border-b-8 border-gray-900">
+            <img src="/netflix-img/images/feature-4.png" alt="" class="w-full sm:w-1/2 mt-2">
+            <section class="sm:ml-14 text-center">
+                <h1 class="text-3xl sm:text-5xl  mb-4" > Create profiles for <br> kids</h1>
+                <p class="text-base sm:text-xl">Send kids on adventures with their favorite <br>characters in a space made just for them—free <br>with your membership.</p>
+            </section>
+        </div>
+   
+
+    <div id="container6" class="flex justify-center items-center bg-black border-b-8 p-10 border-gray-900 text-white">
+        <div class="text-center w-4/5">
+          <h1 class="text-5xl mb-4">Frequently Asked Questions</h1>
+          <div id="1">
+            <section class="flex justify-between items-center p-4 mb-1  bg-gray-700">
+              <h1 class="text-2xl">What is Netflix?</h1>
+              <button class="border-none text-xl " id="buttonShow">+</button>
+            </section>
+            <section class="hidden bg-gray-700 p-4 mb-2" id="section1">
+                <p class="text-left ">
+                    Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.
+                    <br>
+                    You can watch as much as you want, whenever you want without a single commercial – all for one low monthly price. There's always something new to discover and new TV shows and movies are added every week!
+                  </p>
+            </section>
+       
+          </div>
+          <div id="2">
+            <section class="flex justify-between items-center p-4 mb-1  bg-gray-700">
+              <h1 class="text-2xl">How Much does Netflix Cost?</h1>
+              <button class="border-none text-xl " id="buttonShow2">+</button>
+            </section>
+            <section class="hidden bg-gray-700 p-4 mb-2" id="section2">
+                <p class="text-left ">
+                    Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one <br> fixed monthly fee. Plans range from Ksh 200 to Ksh 1,100 a month. No extra costs, no contracts
+                  </p>
+            </section>
+       
+          </div>
+
+          <div id="3">
+            <section class="flex justify-between items-center p-4 mb-1  bg-gray-700">
+              <h1 class="text-2xl">Where Can i Watch?</h1>
+              <button class="border-none text-xl " id="buttonShow3">+</button>
+            </section>
+            <section class="hidden bg-gray-700 p-4 mb-2" id="section3">
+                <p class="text-left ">
+                    Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.
+<br>
+                    You can also download your favorite shows with the iOS or Android app. Use downloads to watch while you're on the go and without an internet connection. Take Netflix with you anywhere.
+                  </p>
+            </section>
+       
+          </div>
+
+          <div id="4">
+            <section class="flex justify-between items-center p-4 mb-1  bg-gray-700">
+              <h1 class="text-2xl">How do I cancle?</h1>
+              <button class="border-none text-xl " id="buttonShow4">+</button>
+            </section>
+            <section class="hidden bg-gray-700 p-4 mb-2" id="section4">
+                <p class="text-left ">
+                    Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.
+                  </p>
+            </section>
+       
+          </div>
+
+          <div id="5">
+            <section class="flex justify-between items-center p-4 mb-1  bg-gray-700">
+              <h1 class="text-2xl">What Can I Watch on Netflix?</h1>
+              <button class="border-none text-xl " id="buttonShow5">+</button>
+            </section>
+            <section class="hidden bg-gray-700 p-4 mb-2" id="section5">
+                <p class="text-left ">
+                    Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.
+                  </p>
+            </section>
+       
+          </div>
+
+          <div id="6">
+            <section class="flex justify-between items-center p-4 mb-1  bg-gray-700 ">
+              <h1 class="text-2xl">Is Netflix good for Kids?</h1>
+              <button class="border-none text-xl " id="buttonShow6">+</button>
+            </section>
+            <section class="hidden bg-gray-700 p-4 mb-2 " id="section6">
+                <p class="text-left ">
+                    The Netflix Kids experience is included in your membership to give parents control while kids enjoy family-friendly TV shows and movies in their own space.
+<br>
+                    Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of content kids can watch and block specific titles you don’t want kids to see.
+                  </p>
+            </section>
+       
+          </div>
+          <button class="text-xl mt-8 bg-red-600 w-80 text-white rounded h-14">Restart Your Membership ></button>
+        </div>
+
+        
+
+
+
+      </div>
+      <div class="flex items-center justify-center">
+        <footer class="flex  flex-col-2 sm:flex-col-4  sm:space-x-40 m-8 underline">
+
+
+            <div>
+                <ul >
+                    <li class="mb-4"><a href="#">Questions?Contact us</a></li>
+                    <li class="mb-4"><a href="#">FAQ</a></li>
+                    <li class="mb-4"><a href="#">Investor Relations</a></li>
+                    <li class="mb-4"><a href="#">Privacy</a></li>
+                    <li class="mb-4"><a href="#">Speed Test</a></li>
+                    <li class="mb-4"><a href="#">Netflix Kenya</a></li>
+        
+                </ul>
+            </div>
+            
+            <div>
+                <ul>
+                    <li class="mb-4"><a href="#">Help Center</a></li>
+                    <li class="mb-4"><a href="#">Jobs</a></li>
+                    <li class="mb-4"><a href="#">Cookie Preference</a></li>
+                    <li class="mb-4"><a href="#">Legal Notice</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <ul>
+                    <li class="mb-4"><a href="#">Account</a></li>
+                    <li class="mb-4" ><a href="#">Ways to Watch</a></li>
+                    <li class="mb-4"><a href="#">Corporate Information</a></li>
+                    <li class="mb-4"><a href="#">Only on Netflix</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <ul>
+                    <li class="mb-4"><a href="#">Media Center</a></li>
+                    <li class="mb-4"><a href="#">Terms of Use</a></li>
+                    <li class="mb-4"><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        
+        </footer>
+        
+      </div>
+  
+    
+      
+    <script src="/index.js"></script>
+</body>
+</html>
